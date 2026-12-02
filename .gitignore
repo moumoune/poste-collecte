@@ -1,0 +1,12 @@
+# Rapports générés par le script
+etat_*.txt
+
+# Fichiers de sauvegarde des éditeurs (nano, vim)
+*~
+*.swp
+
+# Clés privées et fichiers sensibles
+*.key
+*.pem
+id_ed25519*
+id_rsa*
